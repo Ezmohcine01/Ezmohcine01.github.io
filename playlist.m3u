@@ -1,0 +1,119 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz"
+
+# ===== News =====
+#EXTINF:-1 tvg-id="Al.Arabiya.HD.ae" tvg-logo="https://pbs.twimg.com/profile_images/2020559197470109696/ewLBQJzu_bigger.jpg" group-title="News",Al Arabiya
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/HQaGBlcpaGsP6PhEJvnz-RorsR0B9Tywn2CBnuG_5OAa90dSrDOzXPXqi5YEjzdekUNcVerveGanU8mlder48Q/non_transcode/eu-central-1/periscope-replay-direct-prod-eu-central-1-public/master_dynamic_playlist.m3u8?type=live
+
+#EXTINF:-1 tvg-id="Al.Arabiya.Business.ae" tvg-logo="https://pbs.twimg.com/profile_images/2020564920253943808/X822D4eA_reasonably_small.jpg" group-title="News",Al Arabiya Business
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/I79nZOpfME7yoarB2heZugETJQU0OmaSeoY6aLGm46AmLvuLemydW_nOwqg5UVJzLdRT0sbPG-6UD_Wt-foQ4Q/non_transcode/ap-northeast-2/periscope-replay-direct-prod-ap-northeast-2-public/master_dynamic_playlist.m3u8?type=live
+
+#EXTINF:-1 tvg-id="Al.Jazeera.HD.ae" tvg-logo="https://pbs.twimg.com/profile_images/2121874285249568768/TaC_2soA_reasonably_small.jpg" group-title="News",Al Jazeera
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2KoMYzQBAWrKzZ/non_transcode/atla/x-media-live-stream-atla/master_dynamic_highlatency.m3u8?type=live
+
+#EXTINF:-1 tvg-id="Al.Jazeera.Mobasher.HD.ae" tvg-logo="https://pbs.twimg.com/profile_images/1152887558151507970/I8mYC0Ar_bigger.jpg" group-title="News",Al Jazeera Al Aan
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2JQJopMrPlvorZ/non_transcode/atla/x-media-live-stream-atla/master_dynamic_highlatency.m3u8?type=live
+
+#EXTINF:-1 tvg-id="Al.Mayadeen.HD.ae" tvg-logo="https://pbs.twimg.com/profile_images/2126922574051340288/SY_YhNQd_reasonably_small.jpg" group-title="News",Al Mayadeen
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2vyarMpPQMvXbP/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_playlist.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1961816041568313344/oA00t5PK_normal.jpg" group-title="News",Alaraby TV
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2MEodBQOXqnvVO/non_transcode/atla/x-media-live-stream-atla/master_dynamic_playlist.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1073491685269794816/3BQd1ucE_reasonably_small.jpg" group-title="News",Akit TV
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2QnBmKBvMmBZEJ/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1991097393660805120/PnlJnNGW_reasonably_small.jpg" group-title="News",Asharq News
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2onkRMMQWqeanz/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-id="Sky.News.Arabia.HD.ae" tvg-logo="https://pbs.twimg.com/profile_images/1302532298022232067/F8egvgY__reasonably_small.jpg" group-title="News",Sky News Arabia
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2qVgkjYMbgrnaz/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_playlist.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/G8BzYL0bkAA42r_.jpg" group-title="News",CNBC Arabia
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2kEyvbgqnnkzqP/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HO0lNoDb0AAosvD.jpg" group-title="News",Al Jazeera English
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2YRrnaXWMvPRAM/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2131872146984960000/BFZOontW.jpg" group-title="News",GB News
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/1LyxBXavanpGN/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2080234397593411584/K0RnE8tg.jpg" group-title="News",BBC News
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2NgElMbYjRpZVz/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2126969800391872512/pmhxopHM_reasonably_small.jpg" group-title="News",Alghadeer TV
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2QnBmqvjaapWok/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1981407223973584896/S4zr181q_bigger.jpg" group-title="Sports",Al Sahara TV
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2LPErpakObqrAj/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1680793691798028288/ZlQMMKb6_bigger.png" group-title="News",i24NEWS Arabic
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2ZBmjyWvZQenbz/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1680793691798028288/ZlQMMKb6_bigger.png" group-title="News",i24NEWS English
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2qVaXPkVrbyRKA/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1680793691798028288/ZlQMMKb6_bigger.png" group-title="News",i24NEWS French
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2ybJOPajkroJmk/non_transcode/atla/x-media-live-stream-atla/master_dynamic_highlatency.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1680793691798028288/ZlQMMKb6_bigger.png" group-title="News",i24NEWS Hebrew
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2VNJnZaQpWPmpv/non_transcode/atla/x-media-live-stream-atla/master_dynamic_highlatency.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1691656354170019842/AfLznFYv_reasonably_small.png" group-title="News",CNN Türk
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2aWkQYmnbppRZP/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1947652334252658688/U8O0j-Sv_bigger.jpg" group-title="News",Al Sahat TV
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2KoJqjpmrkznpY/non_transcode/atla/x-media-live-stream-atla/master_dynamic_playlist.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1882307676551495680/2DGBIvOP_bigger.jpg" group-title="News",TRT World
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2mdYnrJQQvaMgK/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_highlatency.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1394735604269817857/AXKKo6XT_reasonably_small.jpg" group-title="News",Newsmax
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/bGlrWMQXbZqFHDCOMAcBJsyvok26HeYhXs6thPGYLUcACCOyb5Kor8GGZA44FODglE0UqzaS6rg2JhbaVGbZ4Q/non_transcode/us-east-1/periscope-replay-direct-prod-us-east-1-public/master_dynamic_playlist.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2065102243771146240/rliMWxP__reasonably_small.jpg" group-title="News",Cable Noticias
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2YRrZLPzJZYpnK/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2054006611320930305/3nnFNcyf_reasonably_small.jpg" group-title="General",Canal Once
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2brjaqVvgLnKjq/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2018221822471495680/N4dSGrXM_reasonably_small.jpg" group-title="News",India Today
+https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/2zkqZKXrWMXXlK/non_transcode/pdxa/x-media-live-stream-pdxa/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1524720445257355265/26ZXyiPc_reasonably_small.jpg" group-title="News",Al Jadeed News
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2POReyrWQVmWYz/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2123125337269899264/iz12hDRr_reasonably_small.jpg" group-title="General",Yemen
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2jPgEkkAeQKYpZ/non_transcode/atla/x-media-live-stream-atla/master_dynamic_playlist.m3u8?type=live
+
+spi
+
+#EXTINF:-1 tvg-logo="https://www.pngarts.com/files/7/Live-Streaming-Transparent-Image.png" group-title="Match Today Live",Live 1
+https://prod-fastly-a.video.pscp.tv/Transcoding/v1/hls/2MELgWqbklavAl/non_transcode/atla/x-media-live-stream-atla/master_dynamic_delta.m3u8?type=live
+
+# ===== Movies =====
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HZ23buTWAAAdLdv.jpg" group-title="Movies",Bikini Nuns (2025)
+https://video.twimg.com/amplify_video/2055027102811148289/pl/ZzP4JoTBGuv86-VB.m3u8?tag=27
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HL1dWltWcAAJE0c.jpg" group-title="Movies",Citizen Vigilante (2026)
+https://video.twimg.com/amplify_video/2076980446525837312/pl/Y7XXutFA66V7PhXL.m3u8?tag=28
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HZ3CfNYWAAA_1_Y.jpg" group-title="Movies",Dilan ITB 1997 (2025)
+https://video.twimg.com/amplify_video/2133891296238653440/pl/7OLwd3jcFnTxQIzz.m3u8?tag=29
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HZ7PbHHXEAEdGtG?format=jpg&name=medium" group-title="Movies",Ewaa Weshak (2003)
+https://video.twimg.com/amplify_video/2134344809531777024/pl/ZwmNxDFcBPY7bAVT.m3u8?tag=29
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HZ7iaLYXIAA6XCz?format=jpg&name=medium" group-title="Movies",John Wick: Chapter 2 (2017)
+https://video.twimg.com/amplify_video/2077808832705871872/pl/cDcfFQZXrz0d05Qr.m3u8?tag=29
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HZ20A_MW0AAVyYW.jpg" group-title="Movies",Kaff Al Qamar (2011)
+https://video.twimg.com/amplify_video/213371205
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HaDBM8nWEAAVQqF?format=jpg&name=medium" group-title="Movies",Pulung Gantung: Pati Ngendat (2025)
+https://video.twimg.com/amplify_video/2134027751267119104/pl/mp4a/64000/xEEpypjU5xP2XHNP.m3u8
+
+
+
+
+
+
